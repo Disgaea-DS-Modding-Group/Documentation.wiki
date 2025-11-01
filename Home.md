@@ -102,5 +102,6 @@ ROM Structure:\
 │ └── ___.swav (185 files) [[SWAV]]\
 ├── waku{,2,3}.imy (3 files) [[IMY]]\
 └── wbg{,2,3}.imy (3 files) [[IMY]]\
+
 File tree taken from: https://disgaea.rustedlogic.net/Disgaea_1/DS/File_tree \
 This one will be more updated and maintained.
