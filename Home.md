@@ -5,6 +5,7 @@ File Formats:\
 [[DSARCFL]]\
 [[IMY]]\
 [[MPDS]]\
+[[DSEQ]]\
 More to come soon...
 
 ROM Structure:\
