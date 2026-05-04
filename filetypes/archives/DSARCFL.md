@@ -1,7 +1,7 @@
 **DSARC FL Archive Format**  
 *Specification for DSARC FL `.dat` archives used by Nippon Ichi Software in Disgaea DS*  
 ## Overview  
-The **DSARC FL** archive is a custom container format designed to bundle multiple audio,music, and sound effect files into a single `.dat` archive.
+The **DSARC FL** archive is a custom container format designed to bundle multiple audio, music, and sound effect files into a single `.dat` archive.
 
 - **Magic**: ASCII string `DSARC FL` (8 bytes)
 - **Version**: 32-bit unsigned integer (little-endian)
