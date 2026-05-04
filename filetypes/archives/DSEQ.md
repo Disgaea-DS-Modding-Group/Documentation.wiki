@@ -2,7 +2,7 @@
 *Specification for DSEQ (`.msnd`) archives used by Nippon Ichi Software in Disgaea DS* 
 ## Overview
 
-The **DSEQ** format is a custom archive format made by that bundles Nintendo DS music related data into a single file. It contains exactly three sequential binary chunks:
+The **DSEQ** format is a custom archive format made by Nippon Ichi Software that bundles Nintendo DS music related data into a single file. It contains exactly three sequential binary chunks:
 
 - **[[SSEQ]]** (Sequence data)
 - **[[SBNK]]** (Sound bank)
